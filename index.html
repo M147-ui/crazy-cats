@@ -104,6 +104,48 @@ h2{font-size:26px;color:var(--gold)}
 .box .e{width:104px;height:104px;margin:0 auto}.conf{width:120px;height:120px;margin:0 auto 10px}.pile svg{width:50px;height:50px}.pile .ri{width:46px;height:46px}
 .go{color:var(--gold)}.opp{font-size:0}.opp small,.opp em{font-size:13px}
 .card i{display:none}.card b{width:70px;height:70px;margin-top:-4px}.card span{font-size:14px;margin-top:2px}.hc{margin-inline-start:-24px}.logo{font-size:50px}
+.hc{position:relative}
+.hc.newc .card{animation:pls 1.1s infinite}
+.hc.newc:after{content:"جديدة";position:absolute;top:-14px;inset-inline-start:50%;transform:translateX(-50%);background:var(--gold);color:#2a1000;border-radius:10px;padding:0 8px;font-weight:800;font-size:12px;z-index:5}
+@keyframes pls{50%{box-shadow:0 0 0 8px #ffc94a66,0 5px 0 #a24d00}}
+.btn.pulse{animation:pls 1.1s infinite}.btn.dis{opacity:.5}
+.stg{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;background:radial-gradient(circle at 50% 40%,#3a1a74,#0c0418);padding:calc(10px + env(safe-area-inset-top,0px)) 12px calc(10px + env(safe-area-inset-bottom,0px));animation:fade .3s}
+.stg .skip{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));inset-inline-end:12px;z-index:9;background:#ffffff26;color:#fff;border:0;border-radius:14px;padding:8px 16px;font:inherit;font-size:15px;cursor:pointer}
+.arena{flex:1;position:relative;overflow:hidden;max-width:520px;width:100%;margin:0 auto}
+.capb,.cbar{max-width:520px;width:100%;margin:0 auto}
+.mv{position:absolute;transform:translate(-50%,-50%) rotate(var(--r,0deg)) scale(var(--s,1));transition:left var(--t,1s) ease,top var(--t,1s) ease,transform var(--t,1s) ease,opacity .6s;pointer-events:none}
+.capb{min-height:120px;text-align:center;padding:8px 10px}
+.capb b{display:block;font-family:Lalezar,Tajawal,sans-serif;font-weight:400;font-size:26px;color:var(--gold);animation:fade .4s}
+.capb small{display:block;font-size:16px;line-height:1.6;opacity:.93;margin-top:4px;animation:fade .7s}
+.cbar{min-height:66px}
+.plate{width:120px;text-align:center}
+.plate b{display:block;font-size:16px}.plate small{display:block;color:var(--gold);font-weight:800;font-size:14px}
+.plate .pav .av-svg{width:68px;height:68px}
+.plate.out{filter:grayscale(1);opacity:.45}
+.pav.hit{animation:sh .5s 3}
+.card.back{background:repeating-linear-gradient(45deg,#4a1f8c,#4a1f8c 8px,#3a1670 8px,#3a1670 16px);box-shadow:0 0 0 3px var(--gold) inset,0 8px 14px #0008}
+.card.back:before{display:none}
+.card.shk,.shk{animation:sh .5s 3}
+.slash{width:150px;height:150px}
+.slash path{fill:none;stroke:#ff4466;stroke-width:9;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;animation:dr .5s forwards;filter:drop-shadow(0 0 4px #000)}
+.slash path:nth-child(2){animation-delay:.2s}.slash path:nth-child(3){animation-delay:.4s}
+@keyframes dr{to{stroke-dashoffset:0}}
+.bd{background:var(--red);color:#fff;font-family:Lalezar,Tajawal,sans-serif;font-size:22px;border-radius:16px;padding:4px 16px;white-space:nowrap;animation:pop2 .6s}
+.popin{animation:pop2 .6s;width:100%;height:100%}
+.spin{animation:spin 2.4s linear infinite}@keyframes spin{to{rotate:360deg}}
+.paw{margin-top:34px}.paw svg{display:block}
+.chip2{background:#ffffff1c;border:2px solid #ffffff33;border-radius:16px;padding:6px;text-align:center;width:76px;font-size:13px;line-height:1.3}
+.chip2 .av-svg{width:46px;height:46px}
+.chip2.skipped{filter:grayscale(1);opacity:.5;outline:3px solid var(--red)}
+.tok{background:var(--gold);color:#2a1000;font-family:Lalezar,Tajawal,sans-serif;padding:4px 14px;border-radius:12px;white-space:nowrap}
+.num{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--gold);color:#2a1000;font-weight:900;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center}
+.tipb{position:fixed;inset:0;z-index:28;background:#000a;display:flex;align-items:flex-end;animation:fade .25s}
+.tipb .sheet{width:100%;max-width:520px;margin:0 auto;background:linear-gradient(#35196a,#1f0d45);border-radius:28px 28px 0 0;padding:0 20px calc(20px + env(safe-area-inset-bottom,0px));text-align:center;box-shadow:0 -6px 30px #000a;animation:up .35s}
+.tipb .tic{width:100px;height:100px;margin:-52px auto 4px;background:#2a1255;border-radius:26px;padding:12px;box-shadow:0 0 0 3px var(--gold)}
+.tipb p{font-size:18px;line-height:1.7;margin:6px 0 12px}
+@keyframes up{from{transform:translateY(100%)}}
+.banner{position:fixed;top:32%;inset-inline:0;text-align:center;z-index:26;pointer-events:none;font-family:Lalezar,Tajawal,sans-serif;font-size:38px;color:var(--gold);text-shadow:0 4px 0 #6a2200,0 10px 20px #000a;animation:bn 1.9s forwards}
+@keyframes bn{0%{transform:translateX(120%);opacity:0}22%,70%{transform:none;opacity:1}100%{transform:translateX(-120%);opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -113,15 +155,15 @@ h2{font-size:26px;color:var(--gold)}
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 <script>
 const C={
-cat:{n:'القطة الخطيرة',e:'',d:'تُخرجك من الجولة إلا إذا كان معك درع.'},
-shield:{n:'الدرع',e:'',d:'ينقذك تلقائيًا من القطة الخطيرة، وتُعاد القطة إلى الكومة.'},
-attack:{n:'الهجوم',e:'',d:'يجبر لاعبًا على سحب بطاقتين في دوره القادم.',t:1},
-steal:{n:'السرقة',e:'',d:'تسرق بطاقة عشوائية من لاعب.',t:1},
-swap:{n:'التبديل المجنون',e:'',d:'تبدّل يدك بالكامل مع لاعب.',t:1},
-skip:{n:'تخطي الدور',e:'',d:'يُتخطى دور اللاعب المختار.',t:1},
-peek:{n:'نظرة للمستقبل',e:'',d:'تشاهد البطاقات الثلاث التالية في الكومة.'},
+cat:{n:'القطة الخطيرة',e:'',d:'إذا سحبتها ولم يكن معك درع تخرج من الجولة.'},
+shield:{n:'الدرع',e:'',d:'ينقذك من القطة الخطيرة مرة واحدة، ثم تُخفي القطة في الكومة في مكان تختاره.'},
+attack:{n:'الهجوم',e:'',d:'يسحب خصمك بطاقتين في دوره القادم. الهجمات تتراكم.',t:1},
+steal:{n:'السرقة',e:'',d:'تسحب بطاقة عشوائية من يد خصم دون أن تعرف نوعها.',t:1},
+swap:{n:'التبديل المجنون',e:'',d:'تتبادل كل بطاقاتك مع خصم تختاره.',t:1},
+skip:{n:'تخطي الدور',e:'',d:'يُتخطى دور الخصم القادم فلا يسحب أي بطاقة.',t:1},
+peek:{n:'نظرة للمستقبل',e:'',d:'تنظر سرًا إلى أول 3 بطاقات في الكومة.'},
 luck:{n:'الحظ',e:'',d:'حماية إضافية: تصدّ أول بطاقة قوة موجّهة إليك تلقائيًا.'}};
-const DEF={cat:4,shield:6,attack:5,steal:4,swap:4,skip:4,peek:4,luck:6};
+const DEF={cat:4,shield:6,attack:8,steal:6,swap:5,skip:6,peek:6,luck:0};
 const AV=[0,1,2,3,4,5,6,7];
 const K='cc_state',KC='cc_counts',KS='cc_stats';
 const ld=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
@@ -167,21 +209,24 @@ const nclean=n=>String(n||'').replace(/[<>&"'\\]/g,'').slice(0,12)||'لاعب';
 const clean=s=>{(s.players||[]).forEach(q=>{q.name=nclean(q.name);if(!AV.includes(q.av))q.av=0});s.code=String(s.code||'').replace(/[^A-Z0-9]/g,'');s.log=String(s.log||'').replace(/[<>]/g,'');s.note=String(s.note||'').replace(/[<>]/g,'');return s};
 const FBC={apiKey:"AIzaSyDC94MVrJwBxDz6MuuM5O21MAHiHwwOyD0",authDomain:"crazy-cats-a8a36.firebaseapp.com",databaseURL:"https://crazy-cats-a8a36-default-rtdb.europe-west1.firebasedatabase.app",projectId:"crazy-cats-a8a36",storageBucket:"crazy-cats-a8a36.firebasestorage.app",messagingSenderId:"290554222868",appId:"1:290554222868:web:3573581e099a505dfa8a01"};
 function initOL(){try{if(!window.firebase)return;firebase.initializeApp(FBC);const d=firebase.database();let id=ld('cc_uid',null);if(!id){id='u'+Math.random().toString(36).slice(2,10)+Date.now().toString(36);sv('cc_uid',id)}OL.uid=id;OL.db={doc:p=>{const r=d.ref(p);return{set:o=>r.set(o),get:async()=>{const sn=await r.get();return{exists:sn.exists(),data:()=>sn.val()}},onSnapshot:(cb,er)=>{r.on('value',sn=>cb({exists:sn.exists(),data:()=>sn.val()}),er);return()=>r.off('value')}}}};render()}catch(e){}}
-function sub(){OL.unsub&&OL.unsub();OL.unsub=OL.db.doc('rooms/'+OL.code).onSnapshot(sn=>{if(!sn.exists)return;try{const s=clean(JSON.parse(sn.data().state));if(!S.online||s.v>=(S.v||0)){S=s;render()}}catch(e){}},()=>toast('انقطع الاتصال'))}
+function sub(){OL.unsub&&OL.unsub();OL.unsub=OL.db.doc('rooms/'+OL.code).onSnapshot(sn=>{if(!sn.exists)return;try{const s=clean(JSON.parse(sn.data().state));if(!S.online||s.v>=(S.v||0)){S=s;chkAnim();render()}}catch(e){}},()=>toast('انقطع الاتصال'))}
 function mkRoom(){const code=Array.from({length:4},()=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.random()*32|0]).join('');OL.code=code;S={screen:'lobby',online:true,code,host:OL.uid,v:0,players:[{name:nclean(setup.names[0]),av:setup.av[0],uid:OL.uid}]};save();sub();render()}
-async function joinRoom(){const code=($('#jc').value||'').trim().toUpperCase();if(code.length!==4){toast('اكتب كود الغرفة');return}try{const sn=await OL.db.doc('rooms/'+code).get();if(!sn.exists){toast('الغرفة غير موجودة');return}const s=clean(JSON.parse(sn.data().state));const has=s.players.some(q=>q.uid===OL.uid);if(!has){if(s.screen!=='lobby'){toast('الجولة بدأت بالفعل');return}if(s.players.length>=4){toast('الغرفة ممتلئة');return}s.players.push({name:nclean(setup.names[0]),av:setup.av[0],uid:OL.uid})}OL.code=code;S=s;save();sub();render()}catch(e){toast('تعذّر الانضمام')}}
+async function joinRoom(){const code=($('#jc').value||'').trim().toUpperCase();if(code.length!==4){toast('اكتب كود الغرفة');return}try{const sn=await OL.db.doc('rooms/'+code).get();if(!sn.exists){toast('الغرفة غير موجودة');return}const s=clean(JSON.parse(sn.data().state));const has=s.players.some(q=>q.uid===OL.uid);if(!has){if(s.screen!=='lobby'){toast('الجولة بدأت بالفعل');return}if(s.players.length>=4){toast('الغرفة ممتلئة');return}s.players.push({name:nclean(setup.names[0]),av:setup.av[0],uid:OL.uid})}OL.code=code;S=s;lastAn=(S.anim&&S.anim.id)||'';save();sub();render()}catch(e){toast('تعذّر الانضمام')}}
 function leave(){OL.unsub&&OL.unsub();OL.unsub=null;OL.code=null;S={screen:'start'};render()}
 function replayOL(){S={screen:'lobby',online:true,code:S.code,host:S.host,v:S.v,players:S.players.map(q=>({name:q.name,av:q.av,uid:q.uid}))};save();render()}
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 function go(s){S.screen=s;save();render()}
 function startGame(){
  const lob=S.online&&S.screen==='lobby'?S:null;const n=lob?lob.players.length:setup.n;let pool=[];
- Object.keys(counts).forEach(k=>{if(k!=='cat')for(let i=0;i<counts[k];i++)pool.push(k)});
+ Object.keys(counts).forEach(k=>{if(k!=='cat'&&k!=='shield')for(let i=0;i<counts[k];i++)pool.push(k)});
  shuf(pool);
  const players=[];
- for(let i=0;i<n;i++)players.push(lob?{name:lob.players[i].name,av:lob.players[i].av,uid:lob.players[i].uid,hand:pool.splice(0,4),alive:true}:{name:(setup.names[i]||'لاعب '+(i+1)).trim()||'لاعب '+(i+1),av:setup.av[i],hand:pool.splice(0,4),alive:true});
- for(let i=0;i<Math.max(1,counts.cat);i++)pool.push('cat');
- S={screen:lob?'table':'deal',online:!!lob,code:lob?lob.code:null,host:lob?lob.host:null,v:lob?lob.v:0,log:'',players,deck:shuf(pool),discard:[],cur:0,left:1,extra:players.map(()=>0),skip:players.map(()=>false),note:'',winner:-1,counted:false};
+ for(let i=0;i<n;i++){
+  const base=lob?{name:lob.players[i].name,av:lob.players[i].av,uid:lob.players[i].uid}:{name:(setup.names[i]||'لاعب '+(i+1)).trim()||'لاعب '+(i+1),av:setup.av[i]};
+  players.push(Object.assign(base,{hand:pool.splice(0,5).concat(['shield']),alive:true}))}
+ for(let i=0;i<Math.max(0,counts.shield-n);i++)pool.push('shield');
+ for(let i=0;i<n-1;i++)pool.push('cat');
+ S={screen:lob?'table':'deal',online:!!lob,code:lob?lob.code:null,host:lob?lob.host:null,v:lob?lob.v:0,log:'',bn:1,hl:-1,catHold:false,players,deck:shuf(pool),discard:[],cur:0,left:1,extra:players.map(()=>0),skip:players.map(()=>false),note:'',winner:-1,counted:false};
  sfx.ok();save();render()
 }
 const alive=()=>S.players.map((p,i)=>p.alive?i:-1).filter(i=>i>=0);
@@ -189,48 +234,223 @@ function nextTurn(){
  let p=S.cur;S.note='';
  for(let g=0;g<20;g++){
   do{p=(p+1)%S.players.length}while(!S.players[p].alive);
-  if(S.skip[p]){S.skip[p]=false;S.note=' تم تخطي دور '+S.players[p].name;continue}
+  if(S.skip[p]){S.skip[p]=false;S.note='تم تخطي دور '+S.players[p].name;S.log=S.note;continue}
   break}
- S.cur=p;S.left=1+S.extra[p];S.extra[p]=0;S.screen=S.online?'table':'handoff';save();render()
+ S.cur=p;S.left=1+S.extra[p];S.extra[p]=0;S.hl=-1;S.bn=(S.bn||0)+1;S.screen=S.online?'table':'handoff';save();render()
 }
 /* ---------- actions ---------- */
+const myTurn=()=>!S.online||S.players[S.cur].uid===OL.uid;
 function play(i){
- if(S.online&&S.players[S.cur].uid!==OL.uid){toast('ليس دورك بعد');return}const id=S.players[S.cur].hand[i];sfx.tap();
- if(!C[id].t&&id!=='peek'){toast('هذه البطاقة تعمل تلقائيًا ولا تُلعب يدويًا');return}
- if(id==='peek'){use(i,-1);return}
- ov={type:'target',i};render()
+ if(STG||busy)return;
+ if(!myTurn()){toast('ليس دورك بعد');return}
+ const id=S.players[S.cur].hand[i];sfx.tap();
+ if(!C[id].t&&id!=='peek'){tip(null,id,C[id].n,C[id].d+' هذه البطاقة تعمل تلقائيًا ولا تُلعب يدويًا.');return}
+ const go_=()=>{if(id==='peek')use(i,-1);else{ov={type:'target',i};render()}};
+ tip('p_'+id,id,C[id].n,C[id].d,go_,'فهمت، العب البطاقة')
 }
-function use(i,t){
- const me=S.players[S.cur],id=me.hand.splice(i,1)[0];S.discard.push(id);let msg='',cards=null;
- if(id==='peek'){cards=S.deck.slice(-3).reverse();msg=cards.length?'من الأعلى إلى الأسفل:':'الكومة فارغة!'}
+async function use(i,t){
+ if(STG||busy)return;
+ const me=S.players[S.cur],id=me.hand.splice(i,1)[0];S.discard.push(id);
+ const a={k:id,actor:S.cur,target:t};
+ if(id==='peek'){a.cards=S.deck.slice(-3).reverse()}
  else{
   const tg=S.players[t],li=tg.hand.indexOf('luck');
-  if(li>=0){tg.hand.splice(li,1);S.discard.push('luck');msg=' صدّ '+tg.name+' البطاقة بحظه!'}
-  else if(id==='attack'){S.extra[t]++;msg=tg.name+' سيسحب بطاقتين في دوره القادم!'}
-  else if(id==='skip'){S.skip[t]=true;msg='سيُتخطى دور '+tg.name+'!'}
-  else if(id==='swap'){[me.hand,tg.hand]=[tg.hand,me.hand];msg='تبادلتَ اليد كاملةً مع '+tg.name+'!'}
-  else if(id==='steal'){if(tg.hand.length){const c=tg.hand.splice(Math.random()*tg.hand.length|0,1)[0];me.hand.push(c);msg='سرقتَ '+C[c].e+' '+C[c].n+' من '+tg.name}else msg='يد '+tg.name+' فارغة!'}
+  if(li>=0){tg.hand.splice(li,1);S.discard.push('luck');a.blocked=true}
+  else if(id==='attack'){S.extra[t]++}
+  else if(id==='skip'){S.skip[t]=true}
+  else if(id==='swap'){a.nA=me.hand.length;a.nT=tg.hand.length;const tmp=me.hand;me.hand=tg.hand;tg.hand=tmp}
+  else if(id==='steal'){a.nA=me.hand.length;a.nT=tg.hand.length;if(tg.hand.length){const c=tg.hand.splice(Math.random()*tg.hand.length|0,1)[0];me.hand.push(c);a.card=c;S.hl=S.cur}}
  }
- S.log=me.name+' لعب '+C[id].e+' '+C[id].n+(t>=0?' ضد '+S.players[t].name:'');sfx.ok();vib(30);ov={type:'fx',id,msg,cards};save();render()
+ S.log=me.name+' لعب «'+C[id].n+'»'+(t>=0?' على '+S.players[t].name:'');
+ ov=null;ANIM(a);save();render();await playAnim(a,true);render()
 }
-function draw(){
- if(S.online&&S.players[S.cur].uid!==OL.uid){toast('ليس دورك بعد');return}
+async function draw(){
+ if(STG||busy||S.catHold||S.screen!=='table')return;
+ if(!myTurn()){toast('ليس دورك بعد');return}
+ SEEN.drew=1;sv('cc_seen',SEEN);
  if(!S.deck.length){const r=S.discard.filter(c=>c!=='cat');S.discard=[];S.deck=shuf(r)}
- const me=S.players[S.cur];S.left--;let msg,e,id,die=false;
- if(!S.deck.length){ov={type:'fx',id:'peek',msg:'لا توجد بطاقات للسحب!',after:1};save();render();return}
- id=S.deck.pop();
+ const me=S.players[S.cur];S.left--;
+ if(!S.deck.length){toast('لا توجد بطاقات في الكومة');afterDraw();return}
+ const id=S.deck.pop(),a={k:'draw',actor:S.cur,card:id};
  if(id==='cat'){
   const si=me.hand.indexOf('shield');
-  if(si>=0){me.hand.splice(si,1);S.discard.push('shield');S.deck.splice(Math.random()*(S.deck.length+1)|0,0,'cat');msg='ظهرت القطة الخطيرة!  أنقذك الدرع، وعادت القطة إلى الكومة.';sfx.ok();vib(60)}
-  else{me.alive=false;S.discard.push(...me.hand,'cat');me.hand=[];die=true;msg=' بوم! خرج '+me.name+' من الجولة!';sfx.bad()}
- }else{me.hand.push(id);msg='سحبتَ: '+C[id].e+' '+C[id].n;sfx.tap();vib(20)}
- S.log=me.name+(id==='cat'?(die?' خرج من الجولة ':' نجا بدرع '):' سحب بطاقة');ov={type:'fx',id:id==='cat'?'cat':id,msg,after:1,die};save();render()
+  if(si>=0){me.hand.splice(si,1);S.discard.push('shield');a.res='saved';S.catHold=true;S.log=me.name+' سحب القطة الخطيرة لكن الدرع أنقذه'}
+  else{me.alive=false;S.discard.push(...me.hand,'cat');me.hand=[];a.res='dead';S.log=me.name+' سحب القطة الخطيرة وخرج من الجولة'}
+ }else{me.hand.push(id);S.hl=S.cur;a.res='ok';S.log=me.name+' سحب بطاقة'}
+ ANIM(a);save();render();await playAnim(a,true);
+ if(a.res==='saved'){ov={type:'place'};render();return}
+ afterDraw()
 }
-function closeFx(){
- const a=ov&&ov.after;ov=null;
- if(!a){render();return}
+async function place(k){
+ const L=S.deck.length;let pos;
+ if(k==='r')pos=Math.random()*(L+1)|0;else if(k==='m')pos=Math.round(L/2);else pos=Math.min(+k,L);
+ S.deck.splice(L-pos,0,'cat');S.catHold=false;ov=null;
+ const a={k:'hide',actor:S.cur};S.log=S.players[S.cur].name+' أخفى القطة في الكومة';
+ ANIM(a);save();render();await playAnim(a,true);afterDraw()
+}
+function afterDraw(){
  if(alive().length===1){S.winner=alive()[0];S.screen='win';finish();save();render();sfx.win();vib([100,50,100,50,200]);return}
  if(!S.players[S.cur].alive||S.left<=0)nextTurn();else{save();render()}
+}
+function closeFx(){ov=null;render()}
+/* ---------- tips / coach ---------- */
+let SEEN=ld('cc_seen',{}),introOn=false,lastBn=0;
+function tip(key,icon,title,text,cb,lbl){
+ if(key&&SEEN[key]){cb&&cb();return}
+ if(key){SEEN[key]=1;sv('cc_seen',SEEN)}
+ const d=document.createElement('div');d.className='tipb';
+ d.innerHTML='<div class="sheet"><div class="tic">'+ic(icon)+'</div><h2>'+title+'</h2><p>'+text+'</p><button class="btn">'+(lbl||'فهمت')+'</button></div>';
+ document.body.appendChild(d);d.querySelector('button').onclick=()=>{d.remove();cb&&cb()}
+}
+function resetTips(){SEEN={};sv('cc_seen',SEEN);toast('تم! الشرح التفاعلي سيظهر من جديد في اللعبة القادمة')}
+function openRules(){ov={type:'rules'};render()}
+function banner(t){const d=document.createElement('div');d.className='banner';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2000)}
+function hooks(){
+ if(S.screen!=='table'||STG)return;
+ if(S.bn!==lastBn){lastBn=S.bn;banner('دور '+S.players[S.cur].name)}
+ if(S.catHold&&!ov&&myTurn()&&!busy){ov={type:'place'};render();return}
+ if(!SEEN.intro&&!introOn){introOn=true;SEEN.intro=1;sv('cc_seen',SEEN);
+  tip(null,'cat','هدفك: ابقَ آخر لاعب!','في كومة السحب قطط خطيرة. من يسحب قطة وليس معه درع يخرج من الجولة. آخر لاعب متبقٍ يفوز.',()=>
+  tip(null,'shield','درعك الأول','كل لاعب يبدأ بدرع واحد في يده. الدرع ينقذك من القطة الخطيرة مرة واحدة.',()=>
+  tip(null,'paw','كيف يمر دورك؟','العب بطاقات القوة اللامعة بالذهبي إن أردت (اضغط على البطاقة)، ثم اسحب بطاقة من الكومة لتنهي دورك. جرّب الآن!',()=>{introOn=false},'يلا نلعب')))}
+}
+/* ---------- animation stage ---------- */
+let STG=null,ADV=false,SK=false,lastAn='',busy=false;const Q=[];
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function wt(ms){const e=Date.now()+ms;ADV=false;while(Date.now()<e&&!ADV&&!SK)await sleep(50);ADV=false}
+function ANIM(a){a.id=Date.now()+'_'+Math.random().toString(36).slice(2,6);S.anim=a;lastAn=a.id}
+function chkAnim(){if(S.online&&S.anim&&S.anim.id!==lastAn){lastAn=S.anim.id;playAnim(S.anim,false)}}
+function playAnim(a,l){return new Promise(r=>{Q.push([a,l,r]);pump()})}
+async function pump(){
+ if(busy)return;busy=true;
+ while(Q.length){const [a,l,r]=Q.shift();try{await stage(a,l)}catch(e){console.error('anim',e)}if(STG){STG.remove();STG=null}r()}
+ busy=false
+}
+const PAW='<svg viewBox="0 0 60 92" width="60" height="92"><rect x="17" y="50" width="26" height="42" rx="9" fill="#ffb347" stroke="#1b0b36" stroke-width="3"/><rect x="12" y="72" width="36" height="13" rx="4" fill="#fff" stroke="#1b0b36" stroke-width="3"/><ellipse cx="30" cy="32" rx="23" ry="27" fill="#ffb347" stroke="#1b0b36" stroke-width="3"/><ellipse cx="30" cy="40" rx="10" ry="8" fill="#ff9ec4"/><circle cx="19" cy="25" r="4.5" fill="#ff9ec4"/><circle cx="30" cy="20" r="4.5" fill="#ff9ec4"/><circle cx="41" cy="25" r="4.5" fill="#ff9ec4"/></svg>';
+const BOOM='<div class="popin"><svg viewBox="0 0 100 100" width="230" height="230"><polygon points="50,2 60,30 90,12 72,42 98,55 68,62 80,94 50,74 20,94 32,62 2,55 28,42 10,12 40,30" fill="#ffc94a" stroke="#1b0b36" stroke-width="3" stroke-linejoin="round"/><polygon points="50,22 56,40 74,34 62,48 76,60 56,58 50,78 44,58 24,60 38,48 26,34 44,40" fill="#ff4466"/></svg></div>';
+async function stage(a,loc){
+ SK=false;ADV=false;
+ const P=S.players,A0=P[a.actor],T0=(a.target>=0)?P[a.target]:null,isA=mine()===a.actor,rev=S.online&&isA,k=a.k;
+ const d=document.createElement('div');d.className='stg';
+ d.innerHTML='<button class="skip">تخطي</button><div class="arena"></div><div class="capb"></div><div class="cbar"></div>';
+ document.body.appendChild(d);STG=d;
+ const AR=d.querySelector('.arena'),CP=d.querySelector('.capb'),CB=d.querySelector('.cbar');
+ d.onclick=e=>{if(e.target.tagName!=='BUTTON')ADV=true};d.querySelector('.skip').onclick=()=>{SK=true};
+ const E=(html,cls,x,y,r,s)=>{const e=document.createElement('div');e.className='mv '+(cls||'');e.innerHTML=html;AR.appendChild(e);e.style.left=x;e.style.top=y;e.style.setProperty('--r',(r||0)+'deg');e.style.setProperty('--s',s||1);return e};
+ const M=(e,x,y,r,s,t)=>{e.style.setProperty('--t',(t||1.2)+'s');if(x!=null)e.style.left=x;if(y!=null)e.style.top=y;if(r!=null)e.style.setProperty('--r',r+'deg');if(s!=null)e.style.setProperty('--s',s)};
+ const cap=(t,s)=>{CP.innerHTML='<b>'+t+'</b>'+(s?'<small>'+s+'</small>':'')};
+ const plate=(p,x,y)=>E('<div class="pav">'+av(p.av)+'</div><b>'+p.name+'</b><small class="cn">'+p.hand.length+' بطاقة</small>','plate',x,y);
+ const setC=(e,n)=>{e.querySelector('.cn').textContent=n+' بطاقة'};
+ const back=(x,y,r,s)=>E('<div class="card back"></div>','',x,y,r,s);
+ const face=(id,x,y,r,s)=>E(cardH(id),'',x,y,r,s);
+ const dkE=(x,y,n)=>E('<div class="card back" style="font-size:24px;color:#ffc94a">'+n+'</div>','',x,y,0,1);
+ const btn=lbl=>new Promise(res=>{const b=document.createElement('button');b.className='btn';b.textContent=lbl;b.onclick=()=>{b.remove();res()};CB.appendChild(b);if(SK)b.click()});
+ const gone=e=>{e.style.opacity=0};
+ const xs=(i,N,g)=>(50+(i-(N-1)/2)*g)+'%';
+ const intro=async()=>{const c=face(k,'50%','50%',-8,.2);c.style.opacity=0;await sleep(30);c.style.opacity=1;M(c,null,null,0,1.35,.8);cap('«'+C[k].n+'»',A0.name+' لعب هذه البطاقة: '+C[k].d);sfx.ok();await wt(3200);return c};
+ const blk=async()=>{const e=E('<div class="popin">'+ic('luck')+'</div>','','50%','32%',0,1);e.style.width='96px';e.style.height='96px';cap('حظ! '+T0.name+' صدّ البطاقة','بطاقة الحظ أبطلت التأثير');await wt(2800)};
+ if(k==='attack'){
+  const A=plate(A0,'50%','88%'),T=plate(T0,'50%','13%');
+  const c=await intro();
+  if(a.blocked){gone(c);await blk();return}
+  cap('الهجوم يصيب '+T0.name+'!','سيسحب بطاقتين بدل واحدة في دوره القادم');
+  M(c,'50%','17%',380,.45,1.3);await wt(1400);
+  sfx.bad();T.querySelector('.pav').classList.add('hit');
+  E('<svg class="slash" viewBox="0 0 120 120"><path pathLength="100" d="M22 14Q58 56 36 108"/><path pathLength="100" d="M52 8Q88 56 66 112"/><path pathLength="100" d="M82 14Q112 56 98 108"/></svg>','','50%','14%');
+  gone(c);await wt(1500);
+  E('<div class="bd">يسحب بطاقتين</div>','','50%','28%');
+  cap('عقوبة الهجوم','لو جاءه هجوم آخر قبل دوره تُضاف العقوبة فوق الأولى');await wt(3000);
+ }else if(k==='steal'){
+  const A=plate(A0,'50%','88%'),T=plate(T0,'50%','12%');
+  const c=await intro();gone(c);
+  if(a.blocked){await blk();return}
+  const n=a.nT,N=Math.min(n,6);
+  const cs=[];for(let i=0;i<N;i++)cs.push(back(xs(i,N,13),'32%',(i-(N-1)/2)*7,.62));
+  cap(A0.name+' يمد يده نحو بطاقات '+T0.name,'السرقة تأخذ بطاقة عشوائية دون أن يعرف نوعها');
+  const paw=E(PAW,'paw','50%','80%',0,1);paw.style.zIndex=6;await wt(1600);
+  if(!N){M(paw,'50%','40%',0,1.1,1.6);await wt(2000);cap('يد '+T0.name+' فارغة!','لا توجد بطاقات للسرقة');await wt(2000);M(paw,'50%','92%',0,1,1.2);await wt(1200);return}
+  const kk=Math.random()*N|0,tx=xs(kk,N,13);
+  M(paw,tx,'40%',0,1.1,1.8);await wt(2100);
+  cap('ويسحب بطاقة!','واحدة عشوائية من بين بطاقاته');
+  cs[kk].style.zIndex=5;M(paw,'50%','78%',0,1,2);M(cs[kk],'50%','73%',0,.62,2);await wt(2300);
+  if(rev&&a.card){cs[kk].innerHTML=cardH(a.card);M(cs[kk],'50%','55%',0,1.4,.8);cap('حصلت على «'+C[a.card].n+'»',C[a.card].d);await wt(3200)}
+  else{cap(A0.name+' أخذ بطاقة من '+T0.name,'البطاقة تنضم إلى يده');await wt(2000)}
+  M(cs[kk],'50%','90%',0,.1,.9);gone(paw);setC(T,n-1);setC(A,a.nA+1);await wt(1300);
+ }else if(k==='swap'){
+  const A=plate(A0,'50%','88%'),T=plate(T0,'50%','12%');
+  const c=await intro();gone(c);
+  if(a.blocked){await blk();return}
+  setC(T,a.nT);setC(A,a.nA);
+  const Na=Math.min(a.nA,6),Nt=Math.min(a.nT,6),ga=[],gt=[];
+  for(let i=0;i<Na;i++)ga.push(back(xs(i,Na,13),'68%',(i-(Na-1)/2)*7,.62));
+  for(let i=0;i<Nt;i++)gt.push(back(xs(i,Nt,13),'32%',(i-(Nt-1)/2)*7,.62));
+  const sp=E(ic('swap'),'spin','50%','50%',0,1);sp.style.width='80px';sp.style.height='80px';
+  cap(A0.name+' و'+T0.name+' يتبادلان كل بطاقاتهما','كل واحد يأخذ يد الثاني بالكامل');await wt(2300);
+  ga.forEach((e,i)=>M(e,xs(i,Na,13),'32%',(i-(Na-1)/2)*7,.62,2.2));
+  gt.forEach((e,i)=>M(e,xs(i,Nt,13),'68%',(i-(Nt-1)/2)*7,.62,2.2));
+  await wt(2700);setC(T,a.nA);setC(A,a.nT);gone(sp);
+  cap('تم التبديل!',A0.name+' عنده الآن '+a.nT+' بطاقة، و'+T0.name+' عنده '+a.nA);await wt(2800);
+ }else if(k==='skip'){
+  const c=await intro();gone(c);
+  if(a.blocked){await blk();return}
+  const n=P.length,ord=[];
+  for(let j=0;j<n;j++){const i=(a.actor+j)%n;if(P[i].alive||i===a.target||i===a.actor)ord.push(i)}
+  const L=ord.length,pos=i=>(14+(72/Math.max(L-1,1))*ord.indexOf(i))+'%',ch={};
+  ord.forEach(i=>{ch[i]=E('<div class="chip2">'+av(P[i].av)+'<br>'+P[i].name+'</div>','',pos(i),'48%')});
+  cap('ترتيب الأدوار','الدور ينتقل من لاعب إلى اللاعب التالي');
+  const tok=E('<div class="tok">الدور</div>','',pos(a.actor),'34%');await wt(2600);
+  cap(T0.name+' سيُتخطى!','في دوره القادم لن يسحب أي بطاقة');
+  let pt=false;
+  for(let j=1;j<=L;j++){const i=ord[j%L];
+   if(i===a.target){M(tok,pos(i),'26%',0,1,1);ch[i].classList.add('skipped');await wt(1300);pt=true;continue}
+   M(tok,pos(i),'34%',0,1,1);await wt(1400);if(pt)break}
+  cap('ثم يعود الدور للترتيب الطبيعي','');await wt(2200);
+ }else if(k==='peek'){
+  const A=plate(A0,'50%','88%');
+  const c=await intro();gone(c);
+  const dk=dkE('50%','50%',S.deck.length);
+  const cs=(a.cards||[]).map((id,i)=>{const e=back('50%','50%',0,1);e.style.zIndex=3+i;return e});
+  if(!cs.length){cap('الكومة فارغة','لا توجد بطاقات للنظر إليها');await wt(2400);return}
+  cap(A0.name+' ينظر في الكومة','أول '+cs.length+' بطاقات تُرفع من فوق الكومة');await wt(1200);
+  cs.forEach((e,i)=>M(e,xs(i,cs.length,26),'30%',(i-(cs.length-1)/2)*4,1.05,1.2));await wt(1600);
+  if(isA){
+   if(!S.online)await btn('اكشف الآن (الباقون لا ينظرون!)');
+   cs.forEach((e,i)=>{e.innerHTML=cardH(a.cards[i])+'<div class="num">'+(i+1)+'</div>'});
+   cap('أول '+cs.length+' بطاقات','رقم 1 هي التي ستُسحب أولًا. لا تغيّر الترتيب ولا يراها غيرك.');
+   await btn('تمام، أخفِ البطاقات');
+  }else{cap(A0.name+' ينظر سرًا','لا أحد غيره يرى هذه البطاقات');await wt(3400)}
+  cs.forEach(e=>M(e,'50%','50%',0,1,.9));await wt(1000);cs.forEach(gone);await wt(600);
+ }else if(k==='draw'){
+  const A=plate(A0,'50%','88%');
+  dkE('50%','42%',S.deck.length+1);
+  cap(A0.name+' يسحب بطاقة من الكومة','في كل دور لازم تسحب بطاقة بعد ما تنتهي من لعب بطاقاتك');await wt(1800);
+  const c=back('50%','42%',0,1);c.style.zIndex=4;await sleep(30);
+  if(a.card==='cat'){
+   M(c,'50%','50%',0,1.6,1.1);await wt(1500);
+   c.innerHTML=cardH('cat');c.firstChild.classList.add('shk');sfx.bad();vib([80,40,80]);
+   cap('قطة خطيرة!','هذه البطاقة تُخرج اللاعب من الجولة إلا لو معه درع');await wt(3200);
+   if(a.res==='saved'){
+    const sh=E('<div class="popin">'+ic('shield')+'</div>','','50%','76%',0,1);sh.style.width='96px';sh.style.height='96px';
+    cap('الدرع ينقذ '+A0.name,'يُستهلك الدرع، وتعود القطة إلى الكومة في مكان يختاره سرًا');await wt(3300);gone(sh);M(c,'50%','42%',0,.3,1.2);await wt(1200);
+   }else{
+    E(BOOM,'','50%','50%',0,1.3);vib([200,80,200]);A.classList.add('out');
+    cap(A0.name+' خرج من الجولة!','لم يكن معه درع، وتخرج كل بطاقاته من اللعبة');await wt(3600);
+   }
+  }else{
+   M(c,'50%','80%',0,.9,1.8);await wt(2000);
+   if(rev){c.innerHTML=cardH(a.card);M(c,'50%','60%',0,1.4,.8);cap('سحبت «'+C[a.card].n+'»',C[a.card].d);await wt(3200)}
+   else{cap(A0.name+' سحب بطاقة','البطاقة تنضم إلى يده');await wt(2000)}
+   M(c,'50%','90%',0,.1,.9);await wt(900);
+  }
+ }else if(k==='hide'){
+  plate(A0,'50%','88%');
+  dkE('50%','40%',S.deck.length);
+  const c=face('cat','50%','72%',0,1.1);
+  cap(A0.name+' يخفي القطة في الكومة','لا أحد يعرف مكانها إلا هو. ممكن تُسحب فورًا أو في آخر الكومة!');await wt(2800);
+  M(c,'50%','40%',0,.5,1.8);await wt(2000);gone(c);await wt(800);
+  cap('اختفت القطة...','انتبه عند سحبك!');await wt(1800);
+ }
+ await wt(loc?1200:1500);
 }
 function finish(){
  if(S.counted)return;S.counted=true;const st=ld(KS,{});
@@ -287,20 +507,20 @@ function render(){
   h='<div style="text-align:center"><h2>غرفة اللعب</h2><p>شارك هذا الكود مع أصدقائك:</p><div class="logo">'+S.code+'</div></div>'+S.players.map(q=>'<div class="panel">'+av(q.av)+' '+q.name+(q.uid===S.host?' <span class="crown">'+ic('crown')+'</span>':'')+'</div>').join('')+(S.host===OL.uid?(S.players.length>1?'<button class="btn" onclick="startGame()">ابدأ اللعب </button>':'<p style="text-align:center">بانتظار لاعب آخر على الأقل…</p>'):'<p style="text-align:center">بانتظار المضيف ليبدأ…</p>')+'<button class="btn alt" onclick="leave()">خروج</button>'
  }
  else if(s==='deal'){
-  h='<div style="flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center"><div class="fan">'+['steal','swap','peek'].map(cardH).join('')+'</div><h2>تم توزيع البطاقات!</h2><p>حصل كل لاعب على 4 بطاقات. الكومة تحتوي '+S.deck.length+' بطاقة، وفيها '+S.deck.filter(c=>c==='cat').length+' قطة خطيرة </p><button class="btn" onclick="go(\'handoff\')">هيّا نبدأ!</button></div>'
+  h='<div style="flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center"><div class="fan">'+['steal','swap','peek'].map(cardH).join('')+'</div><h2>تم توزيع البطاقات!</h2><p>حصل كل لاعب على 5 بطاقات ودرع واحد. الكومة تحتوي '+S.deck.length+' بطاقة، وفيها '+S.deck.filter(c=>c==='cat').length+' قطة خطيرة </p><button class="btn" onclick="go(\'handoff\')">هيّا نبدأ!</button></div>'
  }
  else if(s==='handoff'){
   const p=S.players[S.cur];
   h='<div style="flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center"><div style="font-size:16px;color:var(--gold)">'+(S.note||'')+'</div><h2> سلّم الهاتف إلى</h2><div class="big">'+av(p.av)+'</div><div class="logo" style="font-size:38px">'+p.name+'</div>'+(S.left>1?'<p> عليك سحب '+S.left+' بطاقات هذا الدور!</p>':'')+'<p style="opacity:.7">لا تنظر يا بقية اللاعبين </p><button class="btn" onclick="sfx.tap();go(\'table\')">أنا جاهز </button></div>'
  }
  else if(s==='table'){
-  const p=S.players[S.cur];
-  h='<div class="top"><div><b>'+av(p.av)+' دور '+p.name+'</b><br><small>سحبات متبقية: '+S.left+'</small></div><div class="row"><button class="ib" onclick="toggleSfx()">'+icn(sfxOn?'snd':'mute')+'</button><button class="ib" onclick="toggleMus()">'+icn(musOn?'mus':'musoff')+'</button><button class="ib" onclick="ov={type:\'rules\'};render()">؟</button></div></div>'+
-  '<div class="opps">'+S.players.map((q,i)=>i===mine()?'':'<div class="opp '+(i===S.cur?'on ':'')+(q.alive?'':'out')+'">'+av(q.av)+'<small>'+q.name+'</small><em>'+(q.alive?q.hand.length+' بطاقة':'خرج')+'</em>'+(S.extra[i]?'<i>'+ic('attack')+S.extra[i]+'</i>':'')+(S.skip[i]?'<i>'+ic('skip')+'</i>':'')+'</div>').join('')+'</div>'+
+  const p=S.players[S.cur],my=mine(),mt_=myTurn(),hand=my>=0?S.players[my].hand:[];
+  h='<div class="top"><div><b>'+av(p.av)+' دور '+p.name+'</b><br><small>سحبات متبقية: '+S.left+'</small></div><div class="row"><button class="ib" onclick="toggleSfx()">'+icn(sfxOn?'snd':'mute')+'</button><button class="ib" onclick="toggleMus()">'+icn(musOn?'mus':'musoff')+'</button><button class="ib" onclick="openRules()">؟</button></div></div>'+
+  '<div class="opps">'+S.players.map((q,i)=>i===my?'':'<div class="opp '+(i===S.cur?'on ':'')+(q.alive?'':'out')+'">'+av(q.av)+'<small>'+q.name+'</small><em>'+(q.alive?q.hand.length+' بطاقة':'خرج')+'</em>'+(S.extra[i]?'<i>'+ic('attack')+S.extra[i]+'</i>':'')+(S.skip[i]?'<i>'+ic('skip')+'</i>':'')+'</div>').join('')+'</div>'+
   '<div class="center"><div class="pile" onclick="draw()">'+icn('paw')+'<small>اسحب ('+S.deck.length+')</small></div><div class="pile" style="border-style:dashed;background:#ffffff10;cursor:default">'+(S.discard.length?'<span class="ri">'+ic(S.discard[S.discard.length-1])+'</span>':'∅')+'<small>المهملات</small></div></div>'+
-  '<div class="log">'+(S.online?(S.log||'')+(S.players[S.cur].uid===OL.uid?'<br><b class="go">دورك الآن</b>':'<br> بانتظار '+p.name):'اضغط بطاقة قوة للعبها، ثم اسحب لإنهاء دورك')+'</div>'+
-  '<div class="hand">'+S.players[mine()].hand.map((c,i)=>'<div class="hc '+(C[c].t||c==='peek'?'pw':'')+'" tabindex="0" onclick="play('+i+')">'+cardH(c)+'</div>').join('')+'</div>'+
-  '<button class="btn" onclick="draw()">اسحب بطاقة </button>'
+  '<div class="log">'+(S.online?(S.log||'')+(mt_?'<br><b class="go">دورك الآن</b>':'<br>بانتظار '+p.name):(S.log||'اضغط بطاقة قوة للعبها، ثم اسحب لإنهاء دورك'))+'</div>'+
+  '<div class="hand">'+hand.map((c,i)=>'<div class="hc '+(C[c].t||c==='peek'?'pw ':'')+(S.hl===my&&i===hand.length-1?'newc':'')+'" tabindex="0" onclick="play('+i+')">'+cardH(c)+'</div>').join('')+'</div>'+
+  '<button class="btn '+(mt_?'':'dis ')+(SEEN.drew?'':'pulse')+'" onclick="draw()">اسحب بطاقة</button>'
  }
  else if(s==='win'){
   const w=S.players[S.winner],st=ld(KS,{}),r=st[w.name]||{g:1,w:1};
@@ -308,16 +528,17 @@ function render(){
  }
  else if(s==='rules'){
   const st=ld(KS,{}),ks=Object.keys(st);
-  h='<h2> القواعد</h2><div class="panel">في دورك العب أي عدد من بطاقات القوة، ثم <b>اسحب بطاقة</b> لإنهاء الدور. إن سحبت  <b>القطة الخطيرة</b> وليس معك  درع، تخرج من الجولة. آخر لاعب يبقى يفوز.</div>'+Object.keys(C).map(k=>'<div class="panel row" style="justify-content:flex-start"><div class="ri">'+ic(k)+'</div><div><b>'+C[k].n+'</b><br><small>'+C[k].d+'</small></div></div>').join('')+
+  h='<h2> القواعد</h2><div class="panel"><b>الهدف:</b> ابقَ آخر لاعب دون أن تخرج بسبب القطة الخطيرة.<br><b>التجهيز:</b> كل لاعب يأخذ 5 بطاقات ودرعًا واحدًا، وعدد القطط الخطيرة = عدد اللاعبين ناقص واحد.<br><b>دورك:</b> العب ما تشاء من بطاقات القوة (اختياري)، ثم اسحب بطاقة وينتهي دورك.<br><b>القطة:</b> إن سحبتها ومعك درع تنجو وتخفي القطة في الكومة، وإلا تخرج.<br><b>الهجمات:</b> تتراكم، ولا يمكن استهداف لاعب خرج من الجولة.</div><button class="btn alt" onclick="resetTips()">أعد الشرح التفاعلي</button>'+Object.keys(C).filter(k=>k!=='luck'||counts.luck>0).map(k=>'<div class="panel row" style="justify-content:flex-start"><div class="ri">'+ic(k)+'</div><div><b>'+C[k].n+'</b><br><small>'+C[k].d+'</small></div></div>').join('')+
   '<h2> الإحصائيات</h2><div class="panel">'+(ks.length?ks.map(k=>k+': '+st[k].w+' فوز / '+st[k].g+' جولة').join('<br>'):'لا توجد جولات مسجّلة بعد.')+'</div><button class="btn" onclick="go(\''+(S.players&&S.deck&&S.screen!=='start'?'start':'start')+'\')">رجوع</button>'
  }
  else if(s==='settings'){
   const tot=Object.keys(counts).reduce((a,k)=>a+counts[k],0);
-  h='<h2> إعدادات البطاقات</h2><p>المجموع: <b>'+tot+'</b> بطاقة (القطة الخطيرة تُضاف للكومة بعد التوزيع).</p>'+Object.keys(C).map(k=>'<div class="st panel"><span class="row" style="justify-content:flex-start"><span class="ri s">'+ic(k)+'</span>'+C[k].n+'</span><span class="row"><button onclick="cnt(\''+k+'\',-1)">−</button><b style="min-width:26px;text-align:center">'+counts[k]+'</b><button onclick="cnt(\''+k+'\',1)">+</button></span></div>').join('')+
+  h='<h2> إعدادات البطاقات</h2><p>المجموع: <b>'+tot+'</b> بطاقة . القطط الخطيرة = عدد اللاعبين ناقص واحد، ويبدأ كل لاعب بدرع.</p>'+Object.keys(C).filter(k=>k!=='cat').map(k=>'<div class="st panel"><span class="row" style="justify-content:flex-start"><span class="ri s">'+ic(k)+'</span>'+C[k].n+'</span><span class="row"><button onclick="cnt(\''+k+'\',-1)">−</button><b style="min-width:26px;text-align:center">'+counts[k]+'</b><button onclick="cnt(\''+k+'\',1)">+</button></span></div>').join('')+
   '<button class="btn alt" onclick="counts=Object.assign({},DEF);sv(KC,counts);render()">استعادة الافتراضي</button><button class="btn" onclick="go(\'start\')">حفظ ورجوع</button>'
  }
  A.innerHTML=h;
  if(ov)A.insertAdjacentHTML('beforeend',overlay());
+ hooks();
 }
 function cnt(k,d){counts[k]=Math.max(k==='cat'?1:0,Math.min(12,counts[k]+d));sv(KC,counts);render()}
 function overlay(){
@@ -326,6 +547,7 @@ function overlay(){
   return '<div class="ov"><div class="box"><div class=\"e\">'+ic(id)+'</div><h2>'+C[id].n+'</h2><p>اختر الهدف:</p>'+S.players.map((q,i)=>i!==S.cur&&q.alive?'<button class="btn" onclick="use('+ov.i+','+i+')">'+av(q.av)+' '+q.name+'</button>':'').join('')+'<button class="btn alt" onclick="ov=null;render()">إلغاء</button></div></div>'
  }
  if(ov.type==='rules')return '<div class="ov" onclick="ov=null;render()"><div class="box" style="max-height:80%;overflow:auto;text-align:right">'+Object.keys(C).map(k=>'<p><span class="ri s">'+ic(k)+'</span> <b>'+C[k].n+'</b>: '+C[k].d+'</p>').join('')+'<button class="btn">إغلاق</button></div></div>';
+ if(ov.type==='place'){const L=S.deck.length;return '<div class="ov"><div class="box"><div class="e">'+ic('cat')+'</div><h2>أنقذك الدرع!</h2><p>اختر مكان إخفاء القطة داخل الكومة. لا أحد سيعرف مكانها.</p>'+[['الأولى (تُسحب فورًا)',0],['الثالثة',2],['منتصف الكومة','m'],['القاع',L],['عشوائي','r']].map(o=>'<button class="btn alt" data-k="'+o[1]+'" onclick="place(this.dataset.k)">'+o[0]+'</button>').join('')+'</div></div>'}
  const c=ov.id;
  return '<div class="ov"><div class="box '+(ov.die?'shake':'')+'"><div class=\"e\">'+ic(c)+'</div><h2>'+C[c].n+'</h2><p>'+ov.msg+'</p>'+(ov.cards?'<div class="row">'+ov.cards.map(cardH).join('')+'</div>':'')+'<button class="btn" onclick="closeFx()">تمام</button></div></div>'
 }
